@@ -1,98 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>عزام نت | AZZAM NET</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#701c25">
+<title>محلات عالم اللوزي | للهواتف الذكية ومستلزماتها</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+:root{--wine:#791f2a;--wine2:#a7353e;--ink:#191719;--cream:#faf7f2;--gold:#c7a66a;--muted:#777;--line:#eee7df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif}a{text-decoration:none;color:inherit}button,input{font:inherit}.topbar{background:#201d1e;color:#eee;padding:9px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topbar span{opacity:.9}.header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 5px 25px #2510140c}.nav{max-width:1200px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,var(--wine),#391016);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 7px 18px #791f2a30}.brand strong{display:block;font-size:20px;color:var(--wine);font-weight:900;line-height:1.25}.brand small{font-size:10px;color:#777}.links{display:flex;gap:25px;font-size:14px;font-weight:700}.links a:hover{color:var(--wine)}.nav-actions{display:flex;gap:9px;align-items:center}.icon-btn{border:1px solid var(--line);background:white;border-radius:12px;padding:10px 13px;cursor:pointer}.cart-count{background:var(--wine);color:white;border-radius:50%;padding:0 6px;font-size:11px;margin-right:4px}.menu{display:none}.hero{max-width:1200px;margin:28px auto 0;padding:0 22px}.hero-inner{overflow:hidden;position:relative;border-radius:27px;min-height:430px;background:radial-gradient(circle at 15% 20%,#b14a4e 0,transparent 28%),linear-gradient(115deg,#211b1d 0%,#3a171d 50%,#781e2a 100%);color:white;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:55px 7%;box-shadow:0 22px 55px #51151d22}.hero-inner:before,.hero-inner:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;width:450px;height:450px;left:-140px;top:-190px}.hero-inner:after{width:570px;height:570px;left:-200px;top:-250px}.eyebrow{color:#e4c68e;font-size:13px;font-weight:800;letter-spacing:.5px}.hero h1{font-size:clamp(34px,5vw,57px);line-height:1.25;margin:12px 0;font-weight:900}.hero h1 em{font-style:normal;color:#e6c78f}.hero p{color:#eee0df;line-height:2;max-width:520px;font-size:15px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:12px;padding:13px 23px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.btn:hover{transform:translateY(-3px)}.primary{background:var(--gold);color:#211719}.outline{border:1px solid #ffffff70;color:white;background:#ffffff0c}.hero-art{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;min-height:290px}.phone-stage{width:min(300px,80%);height:320px;position:relative;display:grid;place-items:center}.phone{width:150px;height:285px;border-radius:30px;border:6px solid #d7d8db;background:linear-gradient(145deg,#8ca8c5,#182c48 48%,#d3dbe4);box-shadow:20px 25px 45px #0008;transform:rotate(-10deg);position:absolute;left:22px}.phone:before{content:"";position:absolute;inset:9px;border-radius:21px;background:radial-gradient(circle at 65% 30%,#d9e8f4,#51739b 35%,#1c2d4b 75%)}.phone:after{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:48px;height:12px;background:#111;border-radius:20px}.phone.second{transform:rotate(12deg);left:125px;top:25px;background:linear-gradient(145deg,#d6d6d6,#34383e)}.phone.second:before{background:radial-gradient(circle at 30% 30%,#e3e3e3,#77818c 38%,#24272d 80%)}.buds{position:absolute;bottom:5px;right:5px;background:linear-gradient(145deg,#fff,#c8c8c8);color:#555;border-radius:18px;padding:17px 20px;font-size:35px;box-shadow:0 15px 25px #0005}.float-tag{position:absolute;right:0;top:35px;background:#fff;color:var(--wine);padding:10px 15px;border-radius:12px;font-size:12px;font-weight:900;box-shadow:0 10px 30px #0003}.features{max-width:1156px;margin:25px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature{background:white;border:1px solid var(--line);padding:17px;border-radius:15px;display:flex;align-items:center;gap:12px}.feature b{display:block;font-size:13px}.feature small{color:var(--muted);font-size:10px}.feature i{font-style:normal;background:#f8eeee;color:var(--wine);width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:20px}.section{max-width:1200px;margin:75px auto 0;padding:0 22px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:25px}.kicker{font-size:11px;color:var(--wine);font-weight:900}.section h2{font-size:29px;margin:4px 0 0;font-weight:900}.section-head p{color:var(--muted);font-size:12px;margin:0}.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.category{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center;cursor:pointer;transition:.25s}.category:hover{transform:translateY(-5px);border-color:#d7b8b7;box-shadow:0 15px 35px #3a14140c}.category .emoji{height:88px;border-radius:15px;background:linear-gradient(135deg,#f7eeee,#f4e8dc);display:grid;place-items:center;font-size:48px;margin-bottom:14px}.category b{font-size:14px}.category small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.products-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:20px}.search{flex:1;min-width:190px;border:1px solid var(--line);border-radius:12px;background:white;padding:12px 15px;outline:none}.search:focus{border-color:var(--wine)}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:white;border-radius:10px;padding:9px 13px;font-size:12px;cursor:pointer}.filter.active,.filter:hover{background:var(--wine);color:white;border-color:var(--wine)}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}.product:hover{transform:translateY(-5px);box-shadow:0 15px 35px #31151a12}.product-visual{height:175px;display:grid;place-items:center;background:linear-gradient(145deg,#f7f0eb,#eee4df);position:relative;font-size:74px}.product-visual .tag{position:absolute;top:12px;right:12px;background:var(--wine);color:white;border-radius:7px;padding:4px 9px;font-size:10px;font-weight:800}.product-info{padding:16px}.product-info small{color:var(--wine);font-size:10px;font-weight:800}.product-info h3{font-size:15px;margin:5px 0}.product-info p{color:var(--muted);font-size:11px;margin:0 0 13px}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font-size:14px;font-weight:900;color:var(--wine)}.add{border:0;background:#f5e9e8;color:var(--wine);border-radius:9px;padding:8px 11px;font-weight:900;cursor:pointer}.add:hover{background:var(--wine);color:white}.banner{max-width:1156px;margin:75px auto 0;padding:0 22px}.banner-inner{background:linear-gradient(110deg,#2b2021,#711e28);border-radius:22px;padding:35px 5%;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}.banner h2{font-size:25px;margin:0 0 7px}.banner p{font-size:12px;color:#eadada;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.about-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:27px;line-height:2;color:#5f5858;font-size:13px}.about-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:#fff;border:1px solid var(--line);padding:20px;border-radius:15px}.stat strong{display:block;color:var(--wine);font-size:23px}.stat span{font-size:11px;color:var(--muted)}.contact{background:#211c1e;color:white;margin-top:75px;padding:50px 22px 20px}.contact-inner{max-width:1156px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}.contact h2,.contact h3{margin:0 0 12px}.contact p,.contact a{font-size:12px;color:#d8caca;line-height:2}.contact a:hover{color:#e7c78e}.contact .brand strong{color:#fff}.footer{max-width:1156px;margin:35px auto 0;border-top:1px solid #ffffff20;padding-top:17px;text-align:center;color:#a99b9b;font-size:10px}.wa-float{position:fixed;bottom:20px;left:20px;background:#168c55;color:white;border-radius:50px;padding:12px 18px;z-index:25;box-shadow:0 8px 25px #0003;font-weight:900;font-size:13px}.cart-panel{position:fixed;z-index:40;top:0;left:-410px;width:min(390px,92vw);height:100vh;background:#fff;box-shadow:-12px 0 35px #00000012;transition:.3s;padding:22px;display:flex;flex-direction:column}.cart-panel.open{left:0}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.close{border:0;background:#f5eeee;border-radius:9px;padding:8px 12px;cursor:pointer}.cart-items{overflow:auto;flex:1;padding:15px 0}.cart-row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:12px 0;font-size:12px}.cart-row button{border:0;background:none;color:#a33;cursor:pointer}.cart-total{padding:15px 0;font-weight:900;display:flex;justify-content:space-between}.checkout{background:#168c55;color:white;width:100%}.empty{text-align:center;color:#888;padding:40px 0;font-size:13px}.notice{position:fixed;bottom:80px;right:50%;transform:translateX(50%);background:#211c1e;color:white;padding:11px 18px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s;z-index:50;font-size:12px}.notice.show{opacity:1}
+@media(max-width:850px){.links{gap:12px;font-size:12px}.hero-inner{grid-template-columns:1fr .8fr;padding:38px 5%}.features{grid-template-columns:repeat(2,1fr)}.categories,.product-grid{grid-template-columns:repeat(2,1fr)}.contact-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.topbar{justify-content:center;text-align:center}.nav{padding:12px 15px}.brand strong{font-size:16px}.brand small{font-size:9px}.logo{width:42px;height:42px}.links{display:none}.menu{display:inline-block}.hero{padding:0 12px;margin-top:14px}.hero-inner{grid-template-columns:1fr;min-height:auto;padding:34px 23px 12px;text-align:center}.hero h1{font-size:37px}.hero p{font-size:13px}.hero-buttons{justify-content:center}.hero-art{min-height:255px}.phone-stage{height:245px;transform:scale(.8)}.features{padding:0 12px;gap:8px}.feature{padding:12px;gap:8px}.feature i{width:35px;height:35px}.feature b{font-size:11px}.feature small{font-size:9px}.section{margin-top:55px;padding:0 13px}.section h2{font-size:23px}.section-head p{display:none}.categories{gap:9px}.category{padding:12px}.category .emoji{height:70px;font-size:39px}.category b{font-size:12px}.product-grid{gap:10px}.product-visual{height:130px;font-size:55px}.product-info{padding:11px}.product-info h3{font-size:13px}.product-info p{font-size:10px}.price{font-size:12px}.add{padding:7px 8px;font-size:10px}.banner{padding:0 13px;margin-top:55px}.banner-inner{padding:25px 20px;display:block;text-align:center}.banner .btn{margin-top:17px}.about-grid{grid-template-columns:1fr}.contact{padding:38px 18px 18px}.contact-inner{grid-template-columns:1fr;gap:22px}.wa-float{bottom:13px;left:12px}.nav-actions .icon-btn{padding:8px 10px}}
+</style>
 </head>
-
 <body>
-
-<div class="background">
-    <div class="login-container">
-
-        <div class="logo">
-            <div class="wifi-icon">◉</div>
-            <h1>عزام نت</h1>
-            <h3>AZZAM NET</h3>
-        </div>
-
-        <div class="welcome">
-            <h2>مرحباً بك في شبكتنا</h2>
-            <p>استمتع بإنترنت سريع ومستقر</p>
-        </div>
-
-        <div class="login-box">
-
-            <div class="icon">📶</div>
-
-            <h2>تسجيل دخول الكرت</h2>
-
-            <p>أدخل رقم بطاقة الإنترنت للاتصال</p>
-
-            <form id="loginForm"
-                  action="$(link-login-only)"
-                  method="post">
-
-                <input type="hidden" name="dst" value="$(link-orig)">
-                <input type="hidden" name="popup" value="true">
-
-                <input
-                    type="text"
-                    id="cardNumber"
-                    name="username"
-                    placeholder="رقم الكرت"
-                    autocomplete="off"
-                    required
-                >
-
-                <input type="hidden" name="password" id="cardPassword">
-
-                <div id="message"></div>
-
-                <button type="submit" id="loginButton">
-                    <span id="buttonText">تسجيل الدخول</span>
-                </button>
-
-            </form>
-
-            <div class="help">
-                أدخل رقم الكرت بشكل صحيح
-            </div>
-
-        </div>
-
-        <div class="features">
-
-            <div class="feature">
-                <span>⚡</span>
-                <p>سرعة عالية</p>
-            </div>
-
-            <div class="feature">
-                <span>🌐</span>
-                <p>إنترنت مستقر</p>
-            </div>
-
-            <div class="feature">
-                <span>📡</span>
-                <p>تغطية مميزة</p>
-            </div>
-
-        </div>
-
-        <footer>
-            <p>جميع الحقوق محفوظة © 2026</p>
-            <strong>AZZAM NET</strong>
-        </footer>
-
-    </div>
-</div>
-
-<script src="script.js"></script>
-
-</body>
-</html>
-
+<div class="topbar"><span>✦ محلات عالم اللوزي — للهواتف الذكية ومستلزماتها</span><span>جملة • تجزئة &nbsp; | &nbsp; خدمة عملاء مميزة</span></div>
+<header class="header"><nav class="nav">
+<a class="brand" href="#home"><span class="logo">📱</span><span><strong>عالم اللوزي</strong><small>للهواتف الذكية ومستلزماتها</small></span></a>
+<div class="links"><a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></div>
+<div class="nav-actions"><button class="icon-btn menu" onclick="document.querySelector(
+                             
