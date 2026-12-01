@@ -1,1 +1,98 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عزام نت | AZZAM NET</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background">
+    <div class="login-container">
+
+        <div class="logo">
+            <div class="wifi-icon">◉</div>
+            <h1>عزام نت</h1>
+            <h3>AZZAM NET</h3>
+        </div>
+
+        <div class="welcome">
+            <h2>مرحباً بك في شبكتنا</h2>
+            <p>استمتع بإنترنت سريع ومستقر</p>
+        </div>
+
+        <div class="login-box">
+
+            <div class="icon">📶</div>
+
+            <h2>تسجيل دخول الكرت</h2>
+
+            <p>أدخل رقم بطاقة الإنترنت للاتصال</p>
+
+            <form id="loginForm"
+                  action="$(link-login-only)"
+                  method="post">
+
+                <input type="hidden" name="dst" value="$(link-orig)">
+                <input type="hidden" name="popup" value="true">
+
+                <input
+                    type="text"
+                    id="cardNumber"
+                    name="username"
+                    placeholder="رقم الكرت"
+                    autocomplete="off"
+                    required
+                >
+
+                <input type="hidden" name="password" id="cardPassword">
+
+                <div id="message"></div>
+
+                <button type="submit" id="loginButton">
+                    <span id="buttonText">تسجيل الدخول</span>
+                </button>
+
+            </form>
+
+            <div class="help">
+                أدخل رقم الكرت بشكل صحيح
+            </div>
+
+        </div>
+
+        <div class="features">
+
+            <div class="feature">
+                <span>⚡</span>
+                <p>سرعة عالية</p>
+            </div>
+
+            <div class="feature">
+                <span>🌐</span>
+                <p>إنترنت مستقر</p>
+            </div>
+
+            <div class="feature">
+                <span>📡</span>
+                <p>تغطية مميزة</p>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>جميع الحقوق محفوظة © 2026</p>
+            <strong>AZZAM NET</strong>
+        </footer>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
